@@ -1,0 +1,36 @@
+{
+ "id": "sepi-fvtt-system-translation",
+ "title": "Sepi's FVTT System Translation",
+ "description": "Foundry VTT 기본 화면(설정, 사이드바, 장면, 토큰, 저널 등)의 한국어 번역입니다. 게임 시스템과 상관없이 쓸 수 있습니다. 게임 시스템의 번역은 들어 있지 않습니다.",
+ "version": "1.0.0",
+ "authors": [
+  {
+   "name": "Sepi"
+  }
+ ],
+ "license": "LICENSE.md",
+ "compatibility": {
+  "minimum": "14",
+  "verified": "14.370"
+ },
+ "coreTranslation": true,
+ "languages": [
+  {
+   "lang": "ko",
+   "name": "한국어",
+   "path": "lang/ko.json"
+  }
+ ],
+ "relationships": {
+  "conflicts": [
+   {
+    "id": "foundry-core-ko",
+    "type": "module",
+    "reason": "이 모듈이 대신합니다."
+   }
+  ]
+ },
+ "url": "https://github.com/sepi-toolbox/sepi-fvtt-system-translation",
+ "manifest": "https://github.com/sepi-toolbox/sepi-fvtt-system-translation/releases/latest/download/module.json",
+ "download": "https://github.com/sepi-toolbox/sepi-fvtt-system-translation/releases/download/v1.0.0/sepi-fvtt-system-translation.zip"
+}
